@@ -1,98 +1,74 @@
-📊 Customer Retention & Churn Analysis Using Power BI
+Customer Retention & Churn Analysis Using Power BI
 
 📌 Project Overview
 
-Customer Retention and Churn Analysis is a data analytics project developed using Microsoft Power BI as part of the Future Interns – Data Science and Analytics Internship.
-
-The main objective of this project is to analyse customer behaviour, identify customer churn patterns, understand subscription plans, and monitor customer retention using an interactive Power BI dashboard.
+This project focuses on analysing customer retention and churn patterns using Microsoft Power BI. The dashboard provides insights into customer activity, subscription plans, payment methods, contract types, and customer churn.
 
 🎯 Project Objectives
 
-- Analyse customer retention and churn patterns.
+- Analyse customer retention and churn.
 - Identify active and churned customers.
-- Calculate the customer churn rate.
-- Analyse customer subscription plans.
-- Understand customer activity and average tenure.
-- Monitor total monthly revenue.
-- Create an interactive dashboard for business insights.
+- Calculate important business KPIs.
+- Understand customer subscription patterns.
+- Visualize customer data using interactive charts.
+- Build an interactive Power BI dashboard.
 
-🛠️ Tools & Technologies Used
+🛠️ Tools & Technologies
 
 - Microsoft Power BI
 - Microsoft Excel
 - DAX (Data Analysis Expressions)
-- Data Visualization
 
-📈 Key Performance Indicators (KPIs)
+📊 Key Performance Indicators (KPIs)
 
-KPI| Value
-Total Customers| 100
-Active Customers| 77
-Churned Customers| 23
-Churn Rate| 23%
-Average Tenure| 11.21
-Total Monthly Revenue| $63.333K
+- Total Customers: 60
+- Active Customers: 36
+- Churned Customers: 24
+- Churn Rate: 40%
+- Average Tenure: 28.75 Months
+- Total Monthly Revenue: 56K
 
-📊 Dashboard Visualizations
+📈 Dashboard Visualizations
 
-The dashboard includes the following visualizations:
+1. Customer Churn Status – Donut Chart
+2. Customers by Subscription Plan – Pie Chart
+3. Customers by Contract Type – Bar Chart
+4. Customers by Payment Method – Donut Chart
+5. Customers by Age Group – Column Chart
+6. Region-wise Churn Analysis – Bar Chart
+7. Monthly Customer Joining – Line Chart
+8. Subscription Plan vs Churn – Stacked Column Chart
+9. Customer Subscription – Funnel Chart
+10. Customer Churn – Decomposition Tree
 
-1. Donut Chart – Customer Churn Status
-2. Pie Chart – Subscription Plan Distribution
-3. Line Chart – Customer Activity Trends
-4. Treemap – Subscription Plan Analysis
-5. Gauge Chart – Customer Churn Rate
-6. Funnel Chart – Customer Analysis
-7. Ribbon Chart – Customer Activity and Subscription Plan Analysis
+🎛️ Interactive Slicers
 
-🎛️ Interactive Dashboard Features
-
-The dashboard includes interactive slicers:
-
+- Region
 - Subscription Plan
-- Churn Status
 - Contract Type
-- Payment Method
-- Age
+- Churn Status
 
-These slicers help users filter customer data and explore different business insights.
+🔍 Key Insights
 
-💡 Key Insights
+- The dashboard contains 60 customer records.
+- 36 customers are active, while 24 customers have churned.
+- The overall churn rate is 40%.
+- Basic subscription has the highest customer count (29).
+- Credit Card is the most commonly used payment method (21 customers).
+- Customer segments can be explored using interactive slicers.
 
-- Out of 100 customers, 77 are active customers.
-- 23 customers have churned.
-- The overall customer churn rate is 23%.
-- Standard subscription has the highest customer count.
-- The dashboard provides an overview of customer activity and subscription distribution.
+👩‍💻 Internship Details
 
-🎓 Internship Details
-
-- Organization: Future Interns
-- Domain: Data Science and Analytics
-- Duration: 1 Month
-- Project Title: Customer Retention & Churn Analysis
-- Student Name: Sudharshan V
+- Name: Pratosha V
 - College: SNS College of Engineering
-
-📚 Learning Outcomes
-
-Through this project, I gained practical experience in:
-
-- Data analysis and interpretation.
-- Creating KPI cards and DAX measures.
-- Building interactive Power BI dashboards.
-- Working with different data visualizations.
-- Understanding customer retention and churn.
-- Presenting business insights through data visualization.
+- Organization: Future Interns
+- Duration: 1 Month
+- Project: Customer Retention & Churn Analysis
 
 🏁 Conclusion
 
-This project helped me understand how data analytics and Power BI can be used to analyse customer behaviour and business performance.
-
-It was a valuable learning experience during my Data Science and Analytics internship at Future Interns.
+This project helped develop practical skills in data analysis, DAX calculations, data visualization, and interactive dashboard creation using Microsoft Power BI. It provides a clear overview of customer retention and churn patterns.
 
 ---
 
-Developed by: Sudharshan V
-
-⭐ If you find this project useful, feel free to explore the repository!
+#PowerBI #DataAnalytics #CustomerChurn #DataVisualization #FutureInterns #InternshipProject
